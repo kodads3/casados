@@ -17,7 +17,7 @@ const reducir = matchMedia('(prefers-reduced-motion: reduce)');
 
 const medidas = {
     celular: {
-        src: 'imagenes/celular.png',
+        src: 'celular.png',
         ancho: 941,
         alto: 1672,
         x: 110,
@@ -27,7 +27,7 @@ const medidas = {
     },
 
     portada: {
-        src: 'imagenes/portada.png',
+        src: 'portada.png',
         ancho: 1536,
         alto: 1024,
         x: 463,
