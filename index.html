@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f1c9c2">
+  <title>Nuestro primer sí 💗</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%2381283d' d='M16 28C13 24 1 18 1 9Q4 -3 16 7Q28 -3 31 9C31 18 19 24 16 28Z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="estilos.css">
+  <script src="caligrafia.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main id="escena">
+    <!-- Trazos de caligrafía y recortes del sobre original. -->
+    <svg width="0" height="0" class="recursos" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <g id="trazos"></g>
+        <clipPath id="cera" clipPathUnits="objectBoundingBox">
+          <path transform="scale(.00140056 .00240385)" d="M279 221 Q280 199 298 191 C320 186 322 165 350 165 C372 165 378 178 395 181 Q418 186 421 207 C422 226 434 232 426 249 C421 264 437 281 408 294 Q390 299 376 313 Q354 337 329 316 C318 304 303 304 283 284 Q265 268 276 245Z"/>
+        </clipPath>
+        <clipPath id="tapa" clipPathUnits="objectBoundingBox">
+          <path transform="scale(.00140056 .00240385)" d="M0 0 L714 0 Q708 47 688 64 L373 275 Q357 285 341 275 L27 64 Q8 53 0 0Z"/>
+        </clipPath>
+        <clipPath id="bolsillo" clipPathUnits="objectBoundingBox">
+          <path transform="scale(.00140056 .00240385)" d="M0 9 L327 211 Q357 232 387 211 L714 9 V416 H0Z"/>
+        </clipPath>
+        <pattern id="papel" width="114" height="76" patternUnits="userSpaceOnUse" viewBox="0 0 114 76">
+          <image class="textura" preserveAspectRatio="none" width="941" height="1672" x="-146" y="-855"/>
+        </pattern>
+        <linearGradient id="sombra" x1="0" x2="0" y1="0" y2="1">
+          <stop stop-color="#733a19" stop-opacity=".53"/><stop offset=".8" stop-color="#b57841" stop-opacity="0"/>
+        </linearGradient>
+        <path id="pluma" d="M3.5 17.5 3 21l3.7-.8L20 6.8q1.7-2-1-3.7-1.5-1.1-3 .5L3.5 17.5ZM14 6l3.5 3.5M3 21h17" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+      </defs>
+    </svg>
+    <div class="mesa" aria-hidden="true">
+      <img id="fondo" alt="" draggable="false">
+      <div id="seda"></div>
+    </div>
+
+    <header id="dedicatoria">
+      <h1><svg viewBox="-4 -88 480 102" aria-label="Para Valentina" role="img">
+        <use href="#para"/><use href="#valentina" x="179"/>
+      </svg></h1>
+      <p>Con amor, Gabriel</p>
+    </header>
+
+    <div id="dorso" class="pieza" aria-hidden="true"></div>
+    <div id="solapa" class="pieza" aria-hidden="true">
+      <div class="giro">
+        <div class="foto tapa-anterior">
+          <svg class="lleno" viewBox="0 0 714 416">
+            <path fill="url(#papel)" d="M263 168 H330 L351 157 388 164 406 154 441 170V291H263Z"/>
+            <path d="M260 204 344 260 Q357 269 370 260L447 208 M260 210 344 266Q357 275 370 266L447 214" stroke="#b78945" fill="none" stroke-width="2"/>
+          </svg>
+        </div>
+        <div class="tapa-interior">
+          <svg class="lleno" viewBox="0 0 714 416">
+            <path fill="url(#papel)" d="M0 0H714V300H0Z"/>
+            <path fill="url(#sombra)" opacity=".67" d="M0 0H714V140H0Z"/>
+            <path d="M12 1 Q19 43 36 55L340 259Q357 270 374 259L678 55Q695 43 702 1" fill="none" stroke="#c49b61" stroke-width="2.5"/>
+            <path d="M18 2 Q25 42 41 52L340 252Q357 263 374 252L673 52Q689 42 696 2" fill="none" stroke="#c49b61" stroke-width="1.2"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+    <div id="anverso" class="pieza" aria-hidden="true">
+      <svg class="lleno" viewBox="0 0 714 416">
+        <path fill="url(#papel)" d="M0 0H714V416H0Z"/>
+        <path fill="#bb8f63" opacity=".12" d="M0 416 289 188 0 0ZM714 416 425 188 714 0Z"/>
+        <path stroke="#a77749" opacity=".34" stroke-width="2" fill="none" d="M0 416 291 189M714 416 423 189"/>
+        <path stroke="#fffaf3" opacity=".9" stroke-width="3" fill="none" d="M6 416 294 190M708 416 420 190"/>
+        <path fill="none" stroke="#fffaf3" stroke-width="9" d="M0 9 327 211Q357 232 387 211L714 9"/>
+        <path fill="url(#sombra)" opacity=".47" transform="translate(0 416) scale(1 -1)" d="M0 0H714V16H0Z"/>
+      </svg>
+    </div>
+    <div id="sello" class="pieza" aria-hidden="true"><div class="foto cera"></div></div>
+    <button id="tocar" class="pieza" tabindex="-1" aria-label="Abrir el sobre"></button>
+    <button id="abrir" class="principal">Abrir la carta</button>
+
+    <section id="acta" aria-labelledby="titulo" inert>
+      <svg class="marco" viewBox="0 0 360 560" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="oro" x1="0%" x2="85%" y1="5%" y2="95%">
+            <stop stop-color="#a16524"/><stop offset=".2" stop-color="#dcae61"/><stop offset=".38" stop-color="#a56626"/>
+            <stop offset=".56" stop-color="#e4c179"/><stop offset=".84" stop-color="#b28540"/><stop offset="1" stop-color="#e0b966"/>
+          </linearGradient>
+          <g id="rama" stroke="url(#oro)" fill="none" stroke-width=".85" stroke-linecap="round">
+            <path d="M15 78C15 64 16 46 32 32S63 15 78 15M25 40C36 28 22 21 13 29S21 48 21 37C21 33 17 33 17 36M40 25C28 36 21 22 29 13S48 21 37 21C33 21 33 17 36 17M18 52Q32 48 34 36Q26 40 18 52M52 18Q48 32 36 34Q40 26 52 18M24 24 13 13"/>
+            <path fill="url(#oro)" stroke="none" d="M23 23Q11 21 11 11Q21 11 23 23M39 27Q54 32 59 19Q50 28 39 27M27 39Q32 54 19 59Q28 50 27 39M67 15Q55 14 52 9Q62 8 67 15M15 67Q14 55 9 52Q8 62 15 67"/>
+            <circle cx="33" cy="33" r="2"/><circle cx="21" cy="64" r="1"/><circle cx="64" cy="21" r="1"/>
+          </g>
+        </defs>
+        <path d="M70 15H290 M70 545H290 M15 70V490 M345 70V490" fill="none" stroke="url(#oro)" stroke-width="1.1"/>
+        <path d="M58 20H302Q340 20 340 58V502Q340 540 302 540H58Q20 540 20 502V58Q20 20 58 20Z" stroke="url(#oro)" opacity=".75" stroke-width=".55" fill="none"/>
+        <use href="#rama"/><use href="#rama" transform="translate(360) scale(-1 1)"/>
+        <use href="#rama" transform="translate(0 560) scale(1 -1)"/><use href="#rama" transform="translate(360 560) scale(-1)"/>
+        <g fill="none" stroke="url(#oro)" stroke-width="2.8" stroke-linecap="round">
+          <circle cx="169" cy="67" r="17.5"/><circle cx="191" cy="67" r="17.5"/>
+          <path d="M178 51 183 45 177 40 170 44 172 51Z M172 44 182 46 178 51" stroke-width="1.35"/>
+          <path d="M162 55q-6 3-6 10M198 55q6 3 6 10" stroke-width=".85"/>
+        </g>
+        <g fill="none" stroke="url(#oro)" stroke-width=".95">
+          <path d="M107 225q25-7 54 0-14 5-17-1M253 225q-25-7-54 0 14 5 17-1"/>
+          <path d="M125 382H235M166 520h-43m71 0h43"/>
+        </g>
+        <path fill="#923949" d="M180 526 C161 514 177 509 180 517 C183 509 199 514 180 526Z"/>
+      </svg>
+      <h2 id="titulo" tabindex="-1">Acta de matrimonio</h2>
+      <div class="nombres">
+        <svg role="img" aria-label="Valentina" viewBox="-5 -88 303 102"><use href="#valentina"/></svg>
+        <span>&amp;</span>
+        <svg role="img" aria-label="Gabriel" viewBox="-6 -88 242 102"><use href="#gabriel"/></svg>
+      </div>
+      <p class="promesa">Hoy nos damos el sí y prometemos<br>elegirnos cada día.</p>
+      <label class="fecha">
+        <time id="dia"></time>
+        <input id="calendario" type="date" aria-label="Fecha del acta">
+      </label>
+      <div class="firmas">
+        <button type="button" data-nombre="Valentina">
+          <span class="linea"><span><svg viewBox="0 0 24 24"><use href="#pluma"/></svg>Firmar</span></span>
+          <span class="nombre">Valentina</span>
+        </button>
+        <button type="button" data-nombre="Gabriel">
+          <span class="linea"><span><svg viewBox="0 0 24 24"><use href="#pluma"/></svg>Firmar</span></span>
+          <span class="nombre">Gabriel</span>
+        </button>
+      </div>
+    </section>
+    <div id="acciones" inert>
+      <button id="volver">Volver al sobre</button>
+      <button class="principal" id="guardar" hidden>Guardar acta</button>
+    </div>
+    <dialog id="modal" aria-labelledby="nombreFirma">
+      <h3 id="nombreFirma"></h3>
+      <button id="cancelar" aria-label="Cancelar firma">×</button>
+      <canvas width="1080" height="432" id="lienzo" aria-label="Dibuja tu firma"></canvas>
+      <div><button id="limpiar">Borrar</button><button id="confirmar" class="principal" disabled>Listo</button></div>
+    </dialog>
+  </main>
+</body>
+</html>
