@@ -1,6 +1,22 @@
-@font-face{font-family:Cormorant;src:url("fuentes/400Regular.woff") format("woff");font-display:swap}
-@font-face{font-family:Cormorant;font-style:italic;src:url("fuentes/400Regular_Italic.woff") format("woff");font-display:swap}
-@font-face{font-family:Cormorant;font-weight:700;src:url("fuentes/700Bold.woff") format("woff");font-display:swap}
+@font-face {
+    font-family: Cormorant;
+    src: url("400Regular.woff") format("woff");
+    font-display: swap;
+}
+
+@font-face {
+    font-family: Cormorant;
+    font-style: italic;
+    src: url("400Regular_Italic.woff") format("woff");
+    font-display: swap;
+}
+
+@font-face {
+    font-family: Cormorant;
+    font-weight: 700;
+    src: url("700Bold.woff") format("woff");
+    font-display: swap;
+}
 :root{--vino:#792b39;--tinta:#54252b;--crema:#fff9f0;--oro:#a46b28}
 *{box-sizing:border-box}
 html,body{margin:0;background:#f2ccc2;color:var(--tinta);font:16px Cormorant,Georgia,serif}
